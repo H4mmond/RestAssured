@@ -1,4 +1,4 @@
-package practice;
+package academit.practice;
 
 import io.restassured.RestAssured;
 import io.restassured.path.json.JsonPath;
